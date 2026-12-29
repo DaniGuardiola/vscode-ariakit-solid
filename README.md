@@ -1,5 +1,8 @@
 # vscode-ariakit-solid
 
+> [!NOTE]
+> This extension is retired. I made it while I worked on the first port of Ariakit to Solid. Ariakit Solid now lives in the [Ariakit repository](https://github.com/ariakit/ariakit), whose folders have changed since, so most commands here don't work anymore.
+
 A VS Code extension to facilitate porting Ariakit React into Ariakit Solid.
 
 ## Setup
